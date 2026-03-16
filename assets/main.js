@@ -1,53 +1,55 @@
 //Kullanıcıdan Alınan Elemanı Diziye Ekleme (push)
 
- let cities = ["İstanbul", "Ankara", "İzmir"];
+let cities = ["İstanbul", "Ankara", "İzmir"];
 
- let city = prompt("Bir şehir ismi yazınız.");
+let city = prompt("Bir şehir ismi yazınız.");
 
- cities.push(city);
- console.log(cities);
+cities.push(city);
+console.log(cities);
+
 // --------------------------------------------------
 
 // Birden Fazla Kullanıcı Girdisini Diziye Ekleme (push)
 
- let tasks = [];
+let tasks = [];
 
- let count = Number(prompt("Kaç adet görev ekleyeceğinizi yazınız."));
+let count = Number(prompt("Kaç adet görev ekleyeceğinizi yazınız."));
 
- for (let i = 1; i <= count; i++) {
-   let task = prompt(`${i}. görevi yazınız.`);
-   tasks.push(task);
- }
+for (let i = 1; i <= count; i++) {
+  let task = prompt(`${i}. görevi yazınız.`);
+  tasks.push(task);
+}
 
- console.log(tasks);
+console.log(tasks);
+
 // --------------------------------------------------
 
 // Görev Listesinden Son Elemanı Silme (pop)
 
- let tasks = ["Mail gönder", "Toplantıya katıl", "Kod review yap"];
+let tasks = ["Mail gönder", "Toplantıya katıl", "Kod review yap"];
 
- let deletedTask = tasks.pop();
- console.log(deletedTask);
- console.log(tasks);
+let deletedTask = tasks.pop();
+console.log(deletedTask);
+console.log(tasks);
+
 // --------------------------------------------------
 
 // Kullanıcı Onayıyla Son Elemanı Kaldırma (pop)
 
 let files = ["rapor.pdf", "sunum.pptx", "foto.jpg"];
 
-let question = prompt("Son dosyayı silmek istiyor musunuz? (evet/hayır)");
+let question = confirm("Son dosyayı silmek istiyor musunuz?");
 
-question = question.toLowerCase().trim();
-
-if (question == "evet") {
+if (question === true) {
   let deletedFile = files.pop();
   console.log(deletedFile);
 } else if
-  (question == "hayır") {
+  (question === false) {
   console.log(files);
 } else {
   console.log("Geçersiz giriş");
 }
+
 // --------------------------------------------------
 
 
